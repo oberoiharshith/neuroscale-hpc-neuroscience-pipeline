@@ -1,0 +1,13 @@
+session_id,subject_id,session_date,video_path,cohort,genotype,notes
+sess_001,mouse_03,2026-01-10,data/raw_videos/sess_001_mouse_03.mp4,treatment,WT,synthetic placeholder video; pose/ephys are simulated deterministically
+sess_002,mouse_04,2026-01-11,data/raw_videos/sess_002_mouse_04.mp4,treatment,WT,synthetic placeholder video; pose/ephys are simulated deterministically
+sess_003,mouse_01,2026-01-12,data/raw_videos/sess_003_mouse_01.mp4,control,WT,synthetic placeholder video; pose/ephys are simulated deterministically
+sess_004,mouse_03,2026-01-13,data/raw_videos/sess_004_mouse_03.mp4,treatment,WT,synthetic placeholder video; pose/ephys are simulated deterministically
+sess_005,mouse_02,2026-01-14,data/raw_videos/sess_005_mouse_02.mp4,treatment,KO,synthetic placeholder video; pose/ephys are simulated deterministically
+sess_006,mouse_03,2026-01-15,data/raw_videos/sess_006_mouse_03.mp4,treatment,KO,synthetic placeholder video; pose/ephys are simulated deterministically
+sess_007,mouse_01,2026-01-16,data/raw_videos/sess_007_mouse_01.mp4,treatment,KO,synthetic placeholder video; pose/ephys are simulated deterministically
+sess_008,mouse_01,2026-01-17,data/raw_videos/sess_008_mouse_01.mp4,control,KO,synthetic placeholder video; pose/ephys are simulated deterministically
+sess_009,mouse_04,2026-01-18,data/raw_videos/sess_009_mouse_04.mp4,control,KO,synthetic placeholder video; pose/ephys are simulated deterministically
+sess_010,mouse_03,2026-01-19,data/raw_videos/sess_010_mouse_03.mp4,treatment,WT,synthetic placeholder video; pose/ephys are simulated deterministically
+sess_011,mouse_02,2026-01-20,data/raw_videos/sess_011_mouse_02.mp4,control,KO,synthetic placeholder video; pose/ephys are simulated deterministically
+sess_012,mouse_05,2026-01-21,data/raw_videos/sess_012_mouse_05.mp4,treatment,WT,synthetic placeholder video; pose/ephys are simulated deterministically

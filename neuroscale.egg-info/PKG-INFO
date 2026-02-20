@@ -1,0 +1,45 @@
+Metadata-Version: 2.4
+Name: neuroscale
+Version: 0.1.0
+Summary: Personal project: HPC-ready multimodal neuroscience data platform (pose + ephys) with Slurm-style batch processing and DuckDB.
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: duckdb>=1.0.0
+Requires-Dist: pandas>=2.1.0
+Requires-Dist: numpy>=1.25.0
+
+# NeuroScale (Personal Project)
+
+NeuroScale is a personal, end-to-end, HPC-ready neuroscience data platform that mirrors a lab workflow:
+- Batch "pose estimation" over behavioral videos (simulated DeepLabCut-style output)
+- Batch electrophysiology ingestion (simulated)
+- Automated loading into a relational analytics store (DuckDB)
+- Slurm job-array pattern for parallel session processing
+
+## Install and run (local)
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+# Ingest all sessions listed in data/metadata/sessions.csv
+neuroscale
+```
+
+Outputs:
+- `outputs/neuroscale.duckdb`
+
+## Run a single session (HPC/job-array pattern)
+```bash
+neuroscale --only-index 3
+```
+
+## Query examples
+```bash
+duckdb outputs/neuroscale.duckdb -c "SELECT COUNT(*) FROM pose_keypoints;"
+duckdb outputs/neuroscale.duckdb -c "SELECT COUNT(*) FROM neural_signals;"
+python scripts/example_queries.py
+```
+
+## Slurm
+See `slurm/run_neuroscale_array.sh` for a job-array example (each array task processes one session index).

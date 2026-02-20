@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuroscale"
+version = "0.1.0"
+description = "Personal project: HPC-ready multimodal neuroscience data platform (pose + ephys) with Slurm-style batch processing and DuckDB."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "duckdb>=1.0.0",
+  "pandas>=2.1.0",
+  "numpy>=1.25.0",
+]
+
+[project.scripts]
+neuroscale = "neuroscale.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["neuroscale*"]
